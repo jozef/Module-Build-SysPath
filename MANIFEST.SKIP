@@ -33,6 +33,7 @@
 ^MYMETA.yml$
 ^TODO
 ^docs/todo/
+^docs/skills/[^/]+/exams/
 ^Module-Build-SysPath-
 
 ^MYMETA\.json$
