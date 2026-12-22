@@ -1,6 +1,6 @@
 Revision history for Module-Build-SysPath
 
-Unreleased
+0.23    22.12.2026
     - perl-module-build-syspath agent skill: cover moving a distribution from
       Dist::Zilla, keeping repository and bug tracker links in META.json, and
       running ./Build disttest before a release.
